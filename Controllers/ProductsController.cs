@@ -46,7 +46,8 @@ public class ProductsController : ControllerBase
         return CreatedAtAction(
             nameof(GetProductById),
             new { id = product.Id },
-            product);
+            product
+        );
     }
 
 
